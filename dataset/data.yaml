@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 4
+names: ['LANTANA', 'PARTHENIUM', 'SIAM WEED', 'SNAKE WEED']
+
+roboflow:
+  workspace: weed-detection-enh82
+  project: dataset-gig9u
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/weed-detection-enh82/dataset-gig9u/dataset/1
