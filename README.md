@@ -2,8 +2,8 @@
 
 This repository contains:
 - YOLOv5 source code
-- Trained model weights (best.pt)
-- Weed detection dataset in YOLO format
+- Trained model weights (best.pt) [already uploaded]
+- Weed detection dataset in YOLO format (DATASET.v1i.yolov5pytorch.zip)
 
 ## Classes
 - Lantana
@@ -17,11 +17,10 @@ This repository contains:
    `cd YOLOv5-Weed-Detection-Model`
 
 2. Install dependencies:  
-   `pip install -r requirements.txt`
+   `pip install -r yolov5/requirements.txt`
 
 3. Run detection:  
-   `python detect.py --weights best.pt --source path/to/images`
+   `python yolov5/detect.py --weights best.pt --source path/to/images`
 
 4. Train on your own data:  
-   `python train.py --img 640 --batch 16 --epochs 50 --data dataset/data.yaml --weights yolov5s.pt`
-
+   `python yolov5/train.py --img 640 --batch 16 --epochs 50 --data DATASET.v1i.yolov5pytorch/data.yaml --weights yolov5s.pt`
